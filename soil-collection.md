@@ -1,0 +1,7 @@
+Soil was collected at the Sierra Foothills Research & Extension Center on 10/5/2023. Nikolai used a backhoe to scrape vegetation and the first inch or two of soil and then scooped up the next 6-12 inches of soil for collection. Tote #1 was the first collected and is probably the best bet for microbial inoculant as it contains the shallowest soil. We filled 5 27 gallon black tubs and 1 14 gallon tub. 
+
+Existing vegetation at the soil collection site: Avena barbata, Trifolium hirtum, flax (Linum bienne?), Navarretia, another grass that was vulpia like?, Bromus hordeaceus, Erodium botrys, and something similar looking to Madia. Avena was the most abundant species. The site was chosen for its lack of medusahead and current lack of heavy grazing (i.e. not extremely grazed/trampled with lots of dung). There was some cattle dung nearby still as well as gopher mounds. Also, the presence of an N-fixer made this attractive as there is hopefully rhizobia present in the soil.
+
+We collected tubs 1-3 from one location and tubs 4-6 from a second location approximately 12 feet away up the road. Both collection sites were at least 4 feet away from the road. There was a very steep edge next to the roadside and a relatively gently sloped section after that. We collected from the gently sloped section. 
+
+One rain had apparently already occurred a few days to a week prior to collection. 
