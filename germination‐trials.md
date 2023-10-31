@@ -3,7 +3,7 @@
 * Sterilization - 1 min in 75% ethanol. Picked seeds out of a jar with tweezers after this so functionally they were in the Ethanol longer. Maybe should try rinsing the seeds after ethanol bath? 
 * Control - no treatment
 
-Did all factorial combinations of these treatments for ACAM seeds. BRHO seeds were either soaked or untreated.
+Did all factorial combinations of these treatments for ACAM seeds. BRHO seeds were either soaked or untreated. 5 reps per treatment.
 
 10 seeds were put on filter paper in each petri dish. Seeds/filter paper were wetted with DI water and placed in the germination chamber. The chamber is set to 20(?) celsius and has a daylight time of 12(?) hours.
 
