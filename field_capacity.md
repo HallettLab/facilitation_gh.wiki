@@ -25,3 +25,6 @@ Starting 11/2/2023, measured field capacity of 4 different soil textures (5 reps
 * double bag in paper bags
 * Dried at 105C for at least 24 hours
 * Dried an empty bag also to subtract the bag weight from final weights
+
+Notes: 
+* Learned from these trials that using the soil moisture probe left way too many holes in the soil
