@@ -42,3 +42,5 @@
 * Reseeded with 3 BRHO and 12 ACAM in 2 reps and 0 ACAM in 2 reps and watered to saturation on 11/20
 * Watered again with 50g on 11/__ and again with 50g on 11/27
 * Now let it go to 0.5 capacity and maintain at this level
+
+Should also do something with the 0.5 water trials that have not had germination yet - reseed and water perhaps
