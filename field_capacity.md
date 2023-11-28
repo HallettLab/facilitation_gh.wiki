@@ -7,6 +7,7 @@ Starting 11/2/2023, measured field capacity of 4 different soil textures (5 reps
 # Measuring Field Capacity
 ## Pot prep
 * Attached a square of landscape fabric to the pot bottom with a rubber band
+* Measure sand and soil by volume
 * Weigh sand and soil before putting in the pot (the as-is weight or air-dry weight)
 * Mix sand & soil in bowl before pouring into pot
 
