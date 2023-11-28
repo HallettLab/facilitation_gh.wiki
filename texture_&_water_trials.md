@@ -35,3 +35,10 @@
 * Should label the pots as well as using label sticks as these are falling out at times
 * All soil types are shrinking away from the edges of the pots already
 * ACAM seems to be washing to the sides of the pots when watered
+
+
+# 0.25 water treatments
+* Nothing germinated in these
+* Reseeded with 3 BRHO and 12 ACAM in 2 reps and 0 ACAM in 2 reps and watered to saturation on 11/20
+* Watered again with 50g on 11/__ and again with 50g on 11/27
+* Now let it go to 0.5 capacity and maintain at this level
