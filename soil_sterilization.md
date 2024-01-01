@@ -1,16 +1,21 @@
 12/31/23
 
-* *batch 1-1 8:30 - 12;* 
-* batch 2-1 12-3
-* batch 3-1 3-5:45
-* batch 4-1 5:45-overnight
+* batch 1-1 8:30 - 12 A1
+* batch 2-1 12-3 A1
+* batch 3-1 3-5:45 A1
+* batch 4-1 5:45-overnight A1
 
 1/1/24
 
-* batch 5-1 7-9:45
-* *batch 1-2 10-12:30*
-* batch 2-2 12:30- ~3
-* batch 3-2 3 - 5:45
+* batch 5-1 7-9:45 A1
+* *batch 1-2 10-12:30*  A1
+* *batch 2-2 12:30-2*  A1
+
+running
+* batch 6-1 2-3:30? A2
+* batch 3-2 2:30 - 4:15 A1
+
+
 * batch 4-2 5:45 - 8:30
 * batch 6-1 8:30- overnight
 
