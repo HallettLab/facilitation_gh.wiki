@@ -16,16 +16,18 @@
 * batch 9-1 7:45 - overnight A1
 
 1/2/24
-
-running
 * batch 10-1 7:00 - 8:45 A2
 * batch 11-1 7:15 - 9:15 A1
+* batch 5-2 9:15- 11:15 A2
+* batch 12-1 8:45 - 11:00  A1
 
-* batch 5-2 7-9:45 A1
-* batch 11-1
-* batch 12-1
-* batch 13-1
-* batch 14-1
+running
+* batch 13-1 11:20-1:20 A2
+
+on deck
+* batch 14-1 ~12 A1
+
+
 * batch 15-1
 * batch 16-1
 
