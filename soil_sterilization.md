@@ -12,12 +12,28 @@
 * *batch 3-2 2:30 - 4:15* A1
 * batch 7-1 4:15 - 6:15 A2
 * batch 8-1 5-7:45 A1
-
-running
 * *batch 4-2 6:15 - 8:30* A2
 * batch 9-1 7:45 - overnight A1
 
 1/2/24
+
+running
+* batch 10-1 7:00 - 8:45 A2
+* batch 11-1 7:15 - 9:15 A1
+
+* batch 5-2 7-9:45 A1
+* batch 11-1
+* batch 12-1
+* batch 13-1
+* batch 14-1
+* batch 15-1
+* batch 16-1
+
+* batch 6-2 2-4:15 A2
+* batch 7-1 4:15 - 6:15 A2
+* batch 8-1 5-7:45 A1
+* batch 9-1 7:45 - overnight A1
+
 
 6:30 x 2
 8:30 x 2
@@ -27,24 +43,4 @@ running
 4:30 x 2
 6:30 x 2
 8:30 x 2
-
-* batch 5-2 7-9:45 A1
-
-* batch 10-1
-* batch 10-2
-* batch 10-3
-
-* batch 10-4
-* batch 10-5
-* batch 10-6
-* batch 10-7
-
-* batch 6-2 2-4:15 A2
-* batch 7-1 4:15 - 6:15 A2
-* batch 8-1 5-7:45 A1
-* batch 9-1 7:45 - overnight A1
-
-
-
-
 
