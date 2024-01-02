@@ -20,29 +20,28 @@
 * batch 11-1 7:15 - 9:15 A1
 * batch 5-2 9:15- 11:15 A2
 * batch 12-1 8:45 - 11:00  A1
+* batch 13-1 11:20-1:15 A2
+* batch 14-1 1:20 - 3:00 A2
 
 running
-* batch 13-1 11:20-1:20 A2
+* batch 15-1 1:45 - 3:45 A2
+* batch 16-1 3-4:45 A1
 
 on deck
-* batch 14-1 ~12 A1
+* batch 6-2 3:30-5:30 A1
+* batch 7-2 4:45-6:30 A2
 
+* batch 8-2 6-8 A1
+* batch 9-2 6:30-8:15 A2 - needs to be A2 as it ran over night in A1
 
-* batch 15-1
-* batch 16-1
+1/3/24
+* batch 10-2 6:30 - 8:30 A2
+* batch 11-2 6:30 - 8:30 A1
 
-* batch 6-2 2-4:15 A2
-* batch 7-1 4:15 - 6:15 A2
-* batch 8-1 5-7:45 A1
-* batch 9-1 7:45 - overnight A1
+* batch 12-2 8:30 - 10:30  A1
+* batch 13-2 8:30 - 10:30 A2
 
+* batch 14-2 10:30 - 12:30 A2
+* batch 15-2 10:30 - 12:30 A2
 
-6:30 x 2
-8:30 x 2
-10:30 x 2
-12:30 x 2
-2:30 x 2
-4:30 x 2
-6:30 x 2
-8:30 x 2
-
+* batch 16-2 4-6 A1
