@@ -32,12 +32,12 @@
 1/3/24
 * batch 10-2 5:30 - 7:30 A2
 * batch 11-2 5:30 - 7:30 A1
-
-running
 * batch 12-2 7:30 - 9:30  A1
 * batch 13-2 7:30 - 9:30 A2
 
-on deck
+running
 * batch 14-2 9:30 - 11:30 A2
 * batch 15-2 9:30 - 11:30 A2
+
+on deck
 * batch 16-2 11:30-1:30 A1
