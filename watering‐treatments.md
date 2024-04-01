@@ -14,3 +14,9 @@
 * 2/06/24: watered white 100; yellow & red 75; watered all replanted pots at 100
 * 2/08/24: watered white 100; yellow & red 75; watered all replanted pots at 100
 * 2/11/24 - TRANSITION YELLOW & RED REPLANTED POTS TO 0.75; TRANSITION ALL OTHER RED POTS TO 0.6
+
+
+
+
+
+* 3/31/24 - transition white (NOT replanted) pots to 0.75; replanted white pots will be left at 1 for the next 2 weeks
